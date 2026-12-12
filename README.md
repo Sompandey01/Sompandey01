@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="./docs/assets/header.svg" alt="Som Shanker Pandey, DevOps Engineer and AWS Community Builder" width="100%">
+<img src="./assets/header.svg" alt="Som Shanker Pandey, DevOps Engineer and AWS Community Builder" width="100%">
 
 <br>
 
-<a href="mailto:sompandey9876@gmail.com?subject=Hiring%20inquiry%3A%20DevOps%20Engineer"><img src="./docs/assets/hire.svg" alt="Hire me" width="300"></a>
+<a href="mailto:sompandey9876@gmail.com?subject=Hiring%20inquiry%3A%20DevOps%20Engineer"><img src="./assets/hire.svg" alt="Hire me" width="300"></a>
 
 **[Live portfolio](https://Sompandey01.github.io)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/som-shanker-pandey/)** &nbsp;|&nbsp; **[GitHub](https://github.com/sompandey01)**
 
-<img src="./docs/assets/divider.svg" alt="" width="100%">
+<img src="./assets/divider.svg" alt="" width="100%">
 
 </div>
 
@@ -25,7 +25,7 @@ This page is built to be skimmed. Pick the path that matches why you are here.
 ## Who I am
 
 <div align="center">
-<img src="./docs/assets/terminal.svg" alt="Terminal card: som-shanker-pandey, DevOps Engineer and AWS Community Builder, SAA-C03 and KCNA, AWS Terraform Kubernetes GitHub Actions Argo CD Prometheus, open to relocate" width="100%">
+<img src="./assets/terminal.svg" alt="Terminal card: som-shanker-pandey, DevOps Engineer and AWS Community Builder, SAA-C03 and KCNA, AWS Terraform Kubernetes GitHub Actions Argo CD Prometheus, open to relocate" width="100%">
 </div>
 
 <br>
@@ -37,7 +37,7 @@ I am an **AWS Community Builder** (Networking and Content Delivery) and studied 
 ## By the numbers
 
 <div align="center">
-<img src="./docs/assets/stats.svg" alt="4 projects shipped, 99.99% availability, 90% less setup time, 90% smaller Docker images" width="100%">
+<img src="./assets/stats.svg" alt="4 projects shipped, 99.99% availability, 90% less setup time, 90% smaller Docker images" width="100%">
 </div>
 
 ## How my pipelines work
@@ -45,7 +45,7 @@ I am an **AWS Community Builder** (Networking and Content Delivery) and studied 
 Watch a commit travel through the pipeline. Each stage lights up as it passes.
 
 <div align="center">
-<img src="./docs/assets/pipeline.svg" alt="Commit, secret scan, code analysis, image scan, registry, GitOps sync, EKS cluster" width="100%">
+<img src="./assets/pipeline.svg" alt="Commit, secret scan, code analysis, image scan, registry, GitOps sync, EKS cluster" width="100%">
 </div>
 
 <br>
@@ -63,7 +63,7 @@ Click a case file to open it.
 A two-region, three-tier AWS environment defined entirely in Terraform, with cross-region failover. The diagram replays what happens when the primary region goes down.
 
 <div align="center">
-<img src="./docs/assets/multi-region.svg" alt="Animated multi-region failover diagram" width="100%">
+<img src="./assets/multi-region.svg" alt="Animated multi-region failover diagram" width="100%">
 </div>
 
 - **99.99% availability** using Aurora Global Database and cross-region failover
@@ -132,7 +132,7 @@ An AI-powered banking app deployed and monitored on AWS EKS, provisioned with Te
 ## Toolbox
 
 <div align="center">
-<img src="./docs/assets/toolbox.svg" alt="Toolbox: AWS, Docker, Kubernetes, Helm, Terraform, Packer, Ansible, GitHub Actions, Argo CD, Jenkins, Gitleaks, Trivy, SonarQube, Prometheus, Grafana, CloudWatch" width="100%">
+<img src="./assets/toolbox.svg" alt="Toolbox: AWS, Docker, Kubernetes, Helm, Terraform, Packer, Ansible, GitHub Actions, Argo CD, Jenkins, Gitleaks, Trivy, SonarQube, Prometheus, Grafana, CloudWatch" width="100%">
 </div>
 
 <details>
@@ -153,7 +153,7 @@ An AI-powered banking app deployed and monitored on AWS EKS, provisioned with Te
 ## Credentials
 
 <div align="center">
-<img src="./docs/assets/certs.svg" alt="AWS Certified Solutions Architect Associate SAA-C03, Kubernetes and Cloud Native Associate KCNA, AWS Community Builder" width="100%">
+<img src="./assets/certs.svg" alt="AWS Certified Solutions Architect Associate SAA-C03, Kubernetes and Cloud Native Associate KCNA, AWS Community Builder" width="100%">
 </div>
 
 <br>
@@ -172,7 +172,7 @@ I am open to DevOps and cloud roles and happy to relocate. If you have a role, a
 
 <br>
 
-<img src="./docs/assets/footer.svg" alt="Thanks for scrolling. Let's build something reliable." width="100%">
+<img src="./assets/footer.svg" alt="Thanks for scrolling. Let's build something reliable." width="100%">
 
 <sub>Every animation on this page is hand-written SVG. No GIFs and no third-party widgets.</sub>
 
