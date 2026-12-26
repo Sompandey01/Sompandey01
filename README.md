@@ -6,7 +6,7 @@
 
 <a href="mailto:sompandey9876@gmail.com?subject=Hiring%20inquiry%3A%20DevOps%20Engineer"><img src="./assets/hire.svg" alt="Hire me" width="300"></a>
 
-**[Live portfolio](https://Sompandey01.github.io)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/som-shanker-pandey/)** &nbsp;|&nbsp; **[GitHub](https://github.com/sompandey01)**
+**[Live portfolio](https://Sompandey01.github.io/Sompandey01)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/som-shanker-pandey/)** &nbsp;|&nbsp; **[GitHub](https://github.com/sompandey01)**
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
@@ -168,7 +168,7 @@ I am open to DevOps and cloud roles and happy to relocate. If you have a role, a
 
 <a href="mailto:sompandey9876@gmail.com?subject=Hiring%20inquiry%3A%20DevOps%20Engineer"><img src="./assets/hire.svg" alt="Hire me" width="300"></a>
 
-[sompandey9876@gmail.com](mailto:sompandey9876@gmail.com) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/som-shanker-pandey/) &nbsp;|&nbsp; [Portfolio](https://Sompandey01.github.io)
+[sompandey9876@gmail.com](mailto:sompandey9876@gmail.com) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/som-shanker-pandey/) &nbsp;|&nbsp; [Portfolio](https://Sompandey01.github.io/Sompandey01)
 
 <br>
 
